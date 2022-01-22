@@ -1,0 +1,38 @@
+{
+  "updated_at": "2022-01-22 10:31:08.422644",
+  "data": [
+    {
+      "date": "2022-01-21 00:00:00",
+      "raw_robber_price": "53.80",
+      "latex_price": "56.00",
+      "raw_robber_sheet_price": "55.28",
+      "raw_robber_sheet_level_3_price": "58.19",
+      "rss_3_price": "58.50",
+      "market": "สุราษฎร์ธานี",
+      "fob_rss3_price": "65.60"
+    },
+    {
+      "date": "2022-01-21 00:00:00",
+      "raw_robber_price": "53.80",
+      "latex_price": "56.00",
+      "raw_robber_sheet_price": "55.28",
+      "raw_robber_sheet_level_3_price": "58.19",
+      "rss_3_price": "58.50",
+      "market": "สุราษฎร์ธานี",
+      "fob_rss3_price": "65.60"
+    }
+  ],
+  "data_dictionary": {
+    "date": "วันที่",
+    "raw_robber_price": "ยางแผ่นดิบ",
+    "latex_price": "น้ำยางสด(ณ โรงงาน)",
+    "raw_robber_sheet_price": "ยางแผ่นดิบ",
+    "raw_robber_sheet_level_3_price": "ยางแผ่นรมควัน ชั้น3",
+    "rss_3_price": "Rss3 สูงสุด",
+    "market": "ตลาดกลาง",
+    "fob_rss3_price": "'FOB. RSS3(Bangkok)"
+  },
+  "source_reference": [
+    "การยางแห่งประเทศไทย"
+  ]
+}
