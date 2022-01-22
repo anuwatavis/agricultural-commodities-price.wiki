@@ -1,6 +1,16 @@
 {
-  "update_date": "2022-01-22 16:50:01.138854",
+  "update_date": "2022-01-22 16:52:16.072584",
   "data": [
+    {
+      "date": "2022-01-21T00:00:00.000Z",
+      "fob_rss3_price": "65.60",
+      "latex_price": "56.00",
+      "market": "สุราษฎร์ธานี",
+      "raw_robber_price": "53.80",
+      "raw_robber_sheet_level_3_price": "58.19",
+      "raw_robber_sheet_price": "55.28",
+      "rss_3_price": "58.50"
+    },
     {
       "date": "2022-01-21T00:00:00.000Z",
       "fob_rss3_price": "65.60",
