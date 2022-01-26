@@ -1,5 +1,5 @@
 {
-  "update_date": "2022-01-26 02:08:52.218177",
+  "update_date": "2022-01-26 14:36:13.271355",
   "data": [
     {
       "date": "2022-01-21T00:00:00.000Z",
@@ -30,6 +30,16 @@
       "raw_robber_sheet_level_3_price": "57.39",
       "raw_robber_sheet_price": "54.90",
       "rss_3_price": "57.39"
+    },
+    {
+      "date": "2022-01-26T00:00:00.000Z",
+      "fob_rss3_price": "64.90",
+      "latex_price": "53.00",
+      "market": "",
+      "raw_robber_price": "53.05",
+      "raw_robber_sheet_level_3_price": "57.69",
+      "raw_robber_sheet_price": "-",
+      "rss_3_price": "57.69"
     }
   ],
   "data_dictionary": {
