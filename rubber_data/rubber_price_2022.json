@@ -1,5 +1,5 @@
 {
-  "update_date": "2022-03-09 02:19:03.593318",
+  "update_date": "2022-03-09 07:08:40.949305",
   "data": [
     {
       "date": "2022-01-21T00:00:00.000Z",
@@ -290,6 +290,16 @@
       "raw_robber_sheet_level_3_price": "66.90",
       "raw_robber_sheet_price": "63.59",
       "rss_3_price": "66.90"
+    },
+    {
+      "date": "2022-03-09T00:00:00.000Z",
+      "fob_rss3_price": "73.40",
+      "latex_price": "68.30",
+      "market": "สงขลา",
+      "raw_robber_price": "61.55",
+      "raw_robber_sheet_level_3_price": "67.50",
+      "raw_robber_sheet_price": "63.73",
+      "rss_3_price": "67.50"
     }
   ],
   "data_dictionary": {
