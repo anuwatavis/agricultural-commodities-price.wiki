@@ -1,5 +1,5 @@
 {
-  "update_date": "2022-03-24 02:32:42.423417",
+  "update_date": "2022-03-24 07:09:12.685935",
   "data": [
     {
       "date": "2022-01-21T00:00:00.000Z",
@@ -400,6 +400,16 @@
       "raw_robber_sheet_level_3_price": "68.61",
       "raw_robber_sheet_price": "-",
       "rss_3_price": "68.88"
+    },
+    {
+      "date": "2022-03-24T00:00:00.000Z",
+      "fob_rss3_price": "74.75",
+      "latex_price": "66.00",
+      "market": "นครศรีธรรมราช",
+      "raw_robber_price": "61.25",
+      "raw_robber_sheet_level_3_price": "68.86",
+      "raw_robber_sheet_price": "-",
+      "rss_3_price": "69.00"
     }
   ],
   "data_dictionary": {
